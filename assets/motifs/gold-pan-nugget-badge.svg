@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-labelledby="gp-t">
+  <title id="gp-t">Gold pan and nugget badge</title>
+  <defs>
+    <radialGradient id="gp-badge" cx=".5" cy=".4" r=".65">
+      <stop offset="0" stop-color="#23252b"/>
+      <stop offset="1" stop-color="#0c0d10"/>
+    </radialGradient>
+    <linearGradient id="gp-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbe58a"/>
+      <stop offset=".5" stop-color="#d4af37"/>
+      <stop offset="1" stop-color="#7a5e12"/>
+    </linearGradient>
+    <radialGradient id="gp-pan" cx=".5" cy=".45" r=".6">
+      <stop offset="0" stop-color="#3b3f47"/>
+      <stop offset=".7" stop-color="#22252b"/>
+      <stop offset="1" stop-color="#111317"/>
+    </radialGradient>
+    <linearGradient id="gp-nug" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff1a8"/>
+      <stop offset=".45" stop-color="#f5c542"/>
+      <stop offset="1" stop-color="#a37d16"/>
+    </linearGradient>
+  </defs>
+  <circle cx="160" cy="160" r="154" fill="url(#gp-rim)" stroke="#2b2006" stroke-width="4"/>
+  <circle cx="160" cy="160" r="140" fill="url(#gp-badge)" stroke="#d4af37" stroke-width="3"/>
+  <!-- pan -->
+  <ellipse cx="160" cy="172" rx="112" ry="62" fill="#0a0b0d" stroke="#5b606a" stroke-width="3"/>
+  <ellipse cx="160" cy="164" rx="112" ry="62" fill="url(#gp-pan)" stroke="#8b909a" stroke-width="3"/>
+  <ellipse cx="160" cy="166" rx="92" ry="48" fill="none" stroke="#4a4f58" stroke-width="2"/>
+  <!-- gravel -->
+  <g fill="#6b6252" opacity=".8">
+    <circle cx="100" cy="170" r="3"/><circle cx="112" cy="182" r="2"/><circle cx="214" cy="176" r="3"/><circle cx="226" cy="162" r="2"/>
+    <circle cx="150" cy="196" r="2.5"/><circle cx="176" cy="192" r="2"/>
+  </g>
+  <!-- nuggets -->
+  <g stroke="#5a4308" stroke-width="2" stroke-linejoin="round" fill="url(#gp-nug)">
+    <path d="M118 160 l14 -12 l20 2 l8 12 l-8 12 l-22 2 l-12 -8 z"/>
+    <path d="M150 142 l16 -10 l22 4 l6 12 l-10 10 l-24 0 z"/>
+    <path d="M170 164 l18 -6 l16 8 l-4 14 l-18 4 l-14 -8 z"/>
+    <path d="M136 176 l14 -4 l12 8 l-6 10 l-16 0 z"/>
+  </g>
+  <g fill="#fff7cf" opacity=".8">
+    <path d="M126 156 l6 -4 l2 3 l-6 3 z"/><path d="M160 138 l7 -3 l1 3 l-7 2 z"/><path d="M178 162 l6 -2 l1 3 l-6 2 z"/>
+  </g>
+  <!-- banner ribbon -->
+  <path d="M52 236 L268 236 L256 262 L268 288 L52 288 L64 262 Z" fill="#141519" stroke="#d4af37" stroke-width="3" stroke-linejoin="round"/>
+  <text x="160" y="270" text-anchor="middle" font-family="Oswald, 'Arial Narrow', sans-serif" font-weight="700" font-size="24" letter-spacing="4" fill="#f5c542">GOLDFIELDS</text>
+</svg>
