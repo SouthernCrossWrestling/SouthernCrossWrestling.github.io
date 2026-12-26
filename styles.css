@@ -67,8 +67,8 @@ ul,ol{margin:0;padding:0}
 .hub-nav a[aria-current="page"]{background:var(--brass-grad);color:#0d0d10;border-color:#6e5310;box-shadow:inset 0 0 0 1px rgba(255,241,168,.5)}
 
 /* ---------- Buttons ---------- */
-.btn{display:inline-block;font-family:var(--display);text-transform:uppercase;letter-spacing:.08em;text-decoration:none;border:0;cursor:pointer;
-  padding:.8rem 1.5rem;font-size:1.3rem;line-height:1;transition:transform .15s ease,filter .15s ease}
+.btn{display:inline-block;max-width:100%;font-family:var(--display);text-transform:uppercase;letter-spacing:.08em;text-decoration:none;border:0;cursor:pointer;
+  padding:.8rem 1.5rem;font-size:1.3rem;line-height:1.05;white-space:normal;text-align:center;transition:transform .15s ease,filter .15s ease}
 .btn-gold{background:var(--gold-grad);color:#0b0b0d;box-shadow:0 4px 0 #6e5612,0 10px 24px rgba(0,0,0,.55);clip-path:polygon(12px 0,100% 0,calc(100% - 12px) 100%,0 100%)}
 .btn-gold:hover{filter:brightness(1.08);transform:translateY(-1px);color:#000}
 .btn-outline{background:rgba(11,12,15,.4);color:var(--text);border:2px solid var(--gold);clip-path:polygon(12px 0,100% 0,calc(100% - 12px) 100%,0 100%)}
@@ -266,8 +266,10 @@ input:focus,select:focus,textarea:focus{border-color:var(--gold)}
 .package-card ul{margin:0;padding:0 0 0 1.1rem;color:var(--muted);display:grid;gap:.35rem}
 .package-card .btn{margin-top:auto;align-self:stretch;text-align:center;font-size:1.05rem;padding:.85rem 1rem}
 .packages-cta{margin:1.3rem 0 0;display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center}
-.sponsor-actions{margin-top:.2rem}
+.sponsor-actions{margin-top:.2rem;display:grid;gap:.7rem}
+.sponsor-actions .btn,.inquiry-fallback .btn{width:100%}
 .inquiry-fallback{margin-top:1.1rem;padding:1rem;border:1px solid rgba(212,175,55,.45);background:#0c0d10}
+.inquiry-fallback .cta-row{display:grid;gap:.7rem}
 .inquiry-fallback label{display:block;margin:.6rem 0 .35rem;font-family:var(--condensed);font-weight:600;text-transform:uppercase;letter-spacing:.12em;font-size:.9rem;color:var(--gold-light)}
 .inquiry-fallback textarea{width:100%}
 
@@ -290,6 +292,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--gold)}
   .package-grid{grid-template-columns:1fr 1fr}
   .trust-bar{grid-template-columns:repeat(2,1fr)}
   .tour-grid{grid-template-columns:1fr 1fr}
+  .sponsor-actions,.inquiry-fallback .cta-row{grid-template-columns:1fr 1fr}
 }
 @media (min-width:900px){
   .brand span{display:inline}
