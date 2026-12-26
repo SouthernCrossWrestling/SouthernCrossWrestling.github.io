@@ -228,6 +228,8 @@ input:focus,select:focus,textarea:focus{border-color:var(--gold)}
 /* ---------- Sponsors ---------- */
 .sponsor-grid{list-style:none;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
 .sponsor-card{padding:1rem;background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--gold-deep);text-align:center;box-shadow:0 12px 30px rgba(0,0,0,.45)}
+.sponsor-card-link{display:block;color:inherit;text-decoration:none}
+.sponsor-card-link:hover h3,.sponsor-card-link:focus-visible h3{color:var(--gold-light)}
 .sponsor-logo{background:#0b0c0f;padding:.6rem;margin-bottom:.8rem}
 .sponsor-logo img{width:100%;height:auto}
 .sponsor-card h3{margin:0;font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.04em;font-size:1.7rem;line-height:1}
@@ -300,11 +302,24 @@ input:focus,select:focus,textarea:focus{border-color:var(--gold)}
 .news-card,.feed-banner,.show-card,.title-card,.roadmap-item,.poll-card,.faq-item,.media-kit,.scw-spotlight,.promote-cta,.shows-controls,.clash-countdown{
   background:var(--panel);border:1px solid var(--line);padding:1.1rem 1.15rem
 }
+.news-card{padding:0;overflow:hidden}
+.news-card > :not(.news-thumb):not(.news-card-button){margin-left:1.15rem;margin-right:1.15rem}
+.news-card > .btn,.news-card > a.btn{align-self:flex-start;width:auto;margin:0.7rem 1.15rem 1.15rem}
+.news-thumb{width:100%}
+.news-card h3,.news-card .news-excerpt,.news-card .news-meta,.news-card .featured-kicker{padding-left:0}
+.news-card-button{padding:0 0 1.1rem}
+.news-card-button .news-thumb{margin:0 0 .8rem}
+.news-card-button > :not(.news-thumb){margin-left:1.15rem;margin-right:1.15rem}
+.news-thumb{aspect-ratio:16/9;background:#0c0d10;overflow:hidden}
+.news-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.featured-lead{border-color:var(--gold)}
+.featured-kicker{margin:.8rem 0 0;font-family:var(--condensed);font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-bright);font-size:.82rem}
 .news-card h3,.feed-banner h3,.show-card h3,.title-card h3,.scw-spotlight h2,.promote-cta h2{margin:.25rem 0 .5rem;font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.03em;font-size:1.7rem;line-height:1.05}
+.featured-lead h3{font-size:clamp(1.9rem,4vw,2.6rem)}
 .news-excerpt,.show-card p,.scw-spotlight p,.promote-cta p,.roadmap-item p,.media-kit p{color:var(--muted);margin:.25rem 0}
 .news-meta{display:flex;flex-wrap:wrap;gap:.5rem;margin:0}
 .news-date,.news-badge,.roadmap-status,.title-champion,.show-distance{font-family:var(--condensed);font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:.78rem;color:var(--amber)}
-.news-card-button{width:100%;text-align:left;background:none;border:0;color:inherit;cursor:pointer;font:inherit;padding:0}
+.news-card-button{width:100%;text-align:left;background:none;border:0;color:inherit;cursor:pointer;font:inherit;padding:0 0 1.1rem}
 .feed-banner{border-color:var(--gold);background:linear-gradient(180deg,rgba(212,175,55,.14),var(--panel))}
 .cta-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:.8rem}
 .btn-block{display:block;width:100%;text-align:center}
