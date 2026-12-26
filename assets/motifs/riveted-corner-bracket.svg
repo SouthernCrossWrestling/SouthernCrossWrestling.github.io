@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-labelledby="rb-t">
+  <title id="rb-t">Riveted brass corner bracket</title>
+  <desc id="d">Top-left corner bracket in aged brass with iron rivets. Rotate for the other corners.</desc>
+  <defs>
+    <linearGradient id="rb-brass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7dc78"/>
+      <stop offset=".45" stop-color="#d4af37"/>
+      <stop offset="1" stop-color="#7d6114"/>
+    </linearGradient>
+    <radialGradient id="rb-rivet" cx=".35" cy=".35" r=".7">
+      <stop offset="0" stop-color="#e6e8ec"/>
+      <stop offset=".5" stop-color="#8a8f98"/>
+      <stop offset="1" stop-color="#2c2f35"/>
+    </radialGradient>
+  </defs>
+  <!-- L plate -->
+  <path d="M6 6 H194 V40 H52 Q40 40 40 52 V194 H6 Z" fill="url(#rb-brass)" stroke="#2b2006" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M14 14 H186 M14 14 V186" stroke="#fff1b0" stroke-width="2" opacity=".55" fill="none"/>
+  <path d="M46 46 Q34 46 34 58 V186" stroke="#5a4510" stroke-width="2" opacity=".6" fill="none"/>
+  <!-- inner decorative notch -->
+  <path d="M52 40 L64 52 L52 64" fill="none" stroke="#5a4510" stroke-width="2" opacity=".0"/>
+  <!-- rivets -->
+  <g fill="url(#rb-rivet)" stroke="#15171b" stroke-width="2">
+    <circle cx="24" cy="24" r="9"/>
+    <circle cx="168" cy="23" r="8"/>
+    <circle cx="112" cy="23" r="8"/>
+    <circle cx="23" cy="112" r="8"/>
+    <circle cx="23" cy="168" r="8"/>
+  </g>
+  <g fill="#ffffff" opacity=".45">
+    <circle cx="21" cy="21" r="2.5"/><circle cx="165" cy="20" r="2"/><circle cx="109" cy="20" r="2"/><circle cx="20" cy="109" r="2"/><circle cx="20" cy="165" r="2"/>
+  </g>
+</svg>

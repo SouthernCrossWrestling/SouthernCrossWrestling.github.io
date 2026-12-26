@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-labelledby="t d">
+  <title id="t">Crossed pickaxes</title>
+  <desc id="d">Two Victorian goldfields mining pickaxes crossed, with timber handles and forged iron heads.</desc>
+  <defs>
+    <linearGradient id="cp-iron" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8d929a"/>
+      <stop offset=".35" stop-color="#4d525a"/>
+      <stop offset=".7" stop-color="#2a2d33"/>
+      <stop offset="1" stop-color="#15171b"/>
+    </linearGradient>
+    <linearGradient id="cp-wood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5a3a1c"/>
+      <stop offset=".35" stop-color="#a9713a"/>
+      <stop offset=".6" stop-color="#c98d4c"/>
+      <stop offset="1" stop-color="#4e3016"/>
+    </linearGradient>
+    <linearGradient id="cp-brass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f5c542"/>
+      <stop offset=".5" stop-color="#d4af37"/>
+      <stop offset="1" stop-color="#8a6a14"/>
+    </linearGradient>
+    <radialGradient id="cp-glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#f5a623" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#f5a623" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="200" cy="200" r="190" fill="url(#cp-glow)"/>
+  <g id="pickaxe-a" transform="rotate(38 200 200)">
+    <!-- handle -->
+    <path d="M190 92 L210 92 L213 352 Q213 364 200 364 Q187 364 187 352 Z" fill="url(#cp-wood)" stroke="#2a1a0b" stroke-width="3"/>
+    <path d="M197 110 L196 340" stroke="#e0a866" stroke-width="2" opacity=".45"/>
+    <path d="M204 120 L205 330" stroke="#3a230e" stroke-width="1.5" opacity=".5"/>
+    <!-- grip wrap -->
+    <rect x="186" y="318" width="28" height="30" rx="4" fill="#3b2412" stroke="#1d1108" stroke-width="2"/>
+    <path d="M187 326 L213 322 M187 334 L213 330 M187 342 L213 338" stroke="#6b4522" stroke-width="2"/>
+    <!-- head: chisel end left, point end right -->
+    <path d="M62 70 L92 52 Q140 40 186 46 L186 36 L214 36 L214 46 Q262 38 300 30 L340 22 L300 62 Q262 70 214 76 L214 96 L186 96 L186 76 Q140 80 96 86 Z"
+          fill="url(#cp-iron)" stroke="#0b0c0e" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M96 60 Q140 50 184 54" stroke="#c9ced6" stroke-width="2.5" fill="none" opacity=".55"/>
+    <path d="M216 52 Q260 46 300 38" stroke="#c9ced6" stroke-width="2.5" fill="none" opacity=".55"/>
+    <!-- eye collar -->
+    <rect x="182" y="34" width="36" height="64" rx="5" fill="url(#cp-iron)" stroke="#0b0c0e" stroke-width="3"/>
+    <rect x="188" y="40" width="6" height="52" rx="3" fill="#aeb4bd" opacity=".35"/>
+  </g>
+  <g id="pickaxe-b" transform="rotate(-38 200 200)">
+    <path d="M190 92 L210 92 L213 352 Q213 364 200 364 Q187 364 187 352 Z" fill="url(#cp-wood)" stroke="#2a1a0b" stroke-width="3"/>
+    <path d="M197 110 L196 340" stroke="#e0a866" stroke-width="2" opacity=".45"/>
+    <path d="M204 120 L205 330" stroke="#3a230e" stroke-width="1.5" opacity=".5"/>
+    <rect x="186" y="318" width="28" height="30" rx="4" fill="#3b2412" stroke="#1d1108" stroke-width="2"/>
+    <path d="M187 326 L213 322 M187 334 L213 330 M187 342 L213 338" stroke="#6b4522" stroke-width="2"/>
+    <path d="M62 70 L92 52 Q140 40 186 46 L186 36 L214 36 L214 46 Q262 38 300 30 L340 22 L300 62 Q262 70 214 76 L214 96 L186 96 L186 76 Q140 80 96 86 Z"
+          fill="url(#cp-iron)" stroke="#0b0c0e" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M96 60 Q140 50 184 54" stroke="#c9ced6" stroke-width="2.5" fill="none" opacity=".55"/>
+    <path d="M216 52 Q260 46 300 38" stroke="#c9ced6" stroke-width="2.5" fill="none" opacity=".55"/>
+    <rect x="182" y="34" width="36" height="64" rx="5" fill="url(#cp-iron)" stroke="#0b0c0e" stroke-width="3"/>
+    <rect x="188" y="40" width="6" height="52" rx="3" fill="#aeb4bd" opacity=".35"/>
+  </g>
+  <!-- brass binding at the crossing -->
+  <circle cx="200" cy="196" r="17" fill="url(#cp-brass)" stroke="#3a2a06" stroke-width="3"/>
+  <circle cx="200" cy="196" r="7" fill="#5a4510" stroke="#f5c542" stroke-width="2"/>
+</svg>
