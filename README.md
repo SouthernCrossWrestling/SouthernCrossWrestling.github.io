@@ -1,47 +1,43 @@
 # Southern Cross Wrestling (SCW) – Hub site (GitHub Pages)
 
-A free, static, zero-dependency website for **GitHub Pages**. Plain HTML, CSS and a little vanilla JavaScript: no frameworks, no paid services, no external fonts, no checkout.
+A free, static website for **GitHub Pages**. Plain HTML, CSS, and vanilla JavaScript: no frameworks, no paid services, no checkout.
 
 ## Hub tabs (hash navigation)
 
-The top navigation switches tabs instantly and supports deep links:
-
 | Tab | Link | Contents |
 |---|---|---|
-| Home (default) | `#home` | SCW hero with gold-rush styling, **News & Announcements** feed (Goldfields Clash 5–6 March 2027 date announcement, Goldfields tour hype, Upcoming Melbourne Shows TBC, Official 2027 Sponsors), quick links |
-| Events | `#events` | The Goldfields Clash showcase (Night 1 Ballarat Brawl – Friday 5 March 2027, Night 2 Bendigo Bash – Saturday 6 March 2027), Match Card (TBC), Upcoming Melbourne Shows (TBC), GA / Front Row VIP / Weekend Pass ticket waitlist (`#waitlist`) |
-| Roster | `#roster` | Wrestler spotlight cards (TBC), Talent & Booking request form (`#talent`) |
-| Merch | `#merch` | Official SCW Merch coming soon + Notify Me signup |
-| Sponsors | `#sponsors` | Four standalone official sponsors (Midnight Frontier, NextWave Interactive, TrueGrid Solar & Storage, Relic Wear) + $150 / $250 / $500 Local Goldfields Micro-Sponsor tiers |
+| Home | `#home` | Victoria & WWE wrestling news hub, category filters, live headlines with SCW and Victorian Indie posts, sticky SCW sidebar with countdown and Shows Near Me widget |
+| Events | `#events` | The Goldfields Clash (Ballarat Brawl Friday 5 March 2027, Bendigo Bash Saturday 6 March 2027), countdown, roadmap, match card TBC, Melbourne shows TBC, early-bird waitlist |
+| Shows Near Me | `#shows` | Town/postcode or browser location, Haversine distances in km, Featured SCW First / Closest First, SCW shows plus Victorian indie promotions |
+| Roster & Titles | `#roster` | Three inaugural SCW championships (Vacant / TBC), wrestler spotlights TBC, talent and booking form |
+| Merch | `#merch` | Official SCW merch coming soon and Notify Me. Separate from Relic Wear |
+| Sponsors | `#sponsors` | Four standalone official sponsors, $150 / $250 / $500 micro-sponsor tiers, sponsor pack PDF, inquiry form |
+| Fan Zone | `#fanzone` | localStorage fan polls, matchday FAQ, press and media kit |
 
 Without JavaScript, all sections are shown one after another.
+
+## Live headlines
+
+On Home, the page tries `https://southern-cross-wrestling.apps.grok.bot/api/wrestling-news`. If that request is blocked, it falls back to public RSS-to-JSON feeds from WrestleTalk and SEScoops. Curated SCW Official and Victorian Indie posts are always merged in.
 
 ## Files
 
 ```
-index.html                 Page markup, tab routing + form logic
-styles.css                 All styling (mobile-first), Victorian Goldfields theme
+index.html                 Page markup
+styles.css                 Gold-rush styling
+hub.js                     Tabs, news, countdown, Shows Near Me, polls, forms
 assets/scw-logo.png        SCW logo
 assets/sponsors/*.svg      Four standalone official sponsor logos
-assets/motifs/*.svg        Gold-rush motif kit (crossed pickaxes, assay seals, gold pan badge, riveted corner bracket)
-assets/banners/*.png       Goldfields Clash cover banner + 4:5 posters
-.nojekyll                  Tells GitHub Pages to serve files as-is
+assets/motifs/*.svg        Gold-rush motif kit
+assets/banners/*.png       Goldfields Clash banners and posters
+assets/titles/*.svg        Championship crests
+assets/docs/*.pdf          Sponsor pack
+.nojekyll                  Serve files as-is on GitHub Pages
 ```
 
 ## Forms
 
-The ticket waitlist, merch notify and talent & booking forms open the visitor's email app with a pre-filled message to **scwrestlingvic@gmail.com** (mailto). No payment is taken. Each form has a hidden spam-trap field.
-
-## Updating content
-
-- Venues, ticket prices and the match card are **TBC**. Search `index.html` for `TBC` to update them once confirmed.
-- Dates are confirmed: Ballarat Brawl Friday 5 March 2027 (Night 1), Bendigo Bash Saturday 6 March 2027 (Night 2).
-
-## Publish on GitHub Pages (free)
-
-1. Create a public GitHub repository and upload `index.html`, `styles.css`, `README.md`, `.nojekyll` and the `assets` folder.
-2. Go to **Settings → Pages**, choose **Deploy from a branch**, branch **main**, folder **/ (root)**, then **Save**.
-3. After a minute or two the live link appears at the top of the Pages settings.
+Waitlist, merch notify, talent, and sponsor forms open the visitor's email app with a pre-filled message to **scwrestlingvic@gmail.com**. No payment is taken.
 
 ## Preview locally
 
