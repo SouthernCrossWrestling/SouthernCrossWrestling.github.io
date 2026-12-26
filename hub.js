@@ -5,10 +5,11 @@
   var ALIAS = {
     top: "home", news: "home", about: "home",
     "goldfields-clash": "events", "match-card": "events", melbourne: "events",
-    waitlist: "events", "waitlist-form": "events", tickets: "events",
+    "tour-2027": "events", waitlist: "events", "waitlist-form": "events", tickets: "events",
     "shows-near-me": "shows", finder: "shows",
     talent: "roster", titles: "roster",
-    "sponsor-showcase": "sponsors", "micro-sponsors": "sponsors", inquiry: "sponsors",
+    "sponsor-showcase": "sponsors", "micro-sponsors": "sponsors", "why-sponsor": "sponsors",
+    "sponsor-packages": "sponsors", inquiry: "sponsors", "sponsor-form": "sponsors",
     polls: "fanzone", faq: "fanzone", "media-kit": "fanzone"
   };
   var EMAIL = "scwrestlingvic@gmail.com";
@@ -40,13 +41,24 @@
     { id: "mornington", name: "Mornington", postcode: "3931", lat: -38.2179, lng: 145.0388 },
     { id: "castlemaine", name: "Castlemaine", postcode: "3450", lat: -37.0636, lng: 144.2172 },
     { id: "echuca", name: "Echuca", postcode: "3564", lat: -36.1400, lng: 144.7500 },
-    { id: "horsham", name: "Horsham", postcode: "3400", lat: -36.7167, lng: 142.2000 }
+    { id: "horsham", name: "Horsham", postcode: "3400", lat: -36.7167, lng: 142.2000 },
+    { id: "sale", name: "Sale", postcode: "3850", lat: -38.1100, lng: 147.0680 },
+    { id: "adelaide", name: "Adelaide", postcode: "5000", lat: -34.9285, lng: 138.6007 }
   ];
 
   var SHOWS = [
     { id: "scw-ballarat", featured: true, region: "regional", category: "scw", name: "SCW: The Goldfields Clash — Night 1: Ballarat Brawl", place: "Ballarat, VIC", lat: -37.5622, lng: 143.8503, when: "Friday 5 March 2027 · 7:00 PM AEDT", detail: "Venue and prices TBC.", href: "#waitlist", cta: "Join Ticket Waitlist" },
     { id: "scw-bendigo", featured: true, region: "regional", category: "scw", name: "SCW: The Goldfields Clash — Night 2: Bendigo Bash", place: "Bendigo, VIC", lat: -36.7570, lng: 144.2794, when: "Saturday 6 March 2027", detail: "Venue, prices, and start time TBC.", href: "#waitlist", cta: "Join Ticket Waitlist" },
-    { id: "scw-melbourne", featured: true, region: "metro", category: "scw", name: "SCW: Upcoming Melbourne Shows", place: "Melbourne, VIC", lat: -37.8136, lng: 144.9631, when: "2027 (Dates & Venues TBC)", detail: "Melbourne dates, venues, and prices are TBC.", href: "#melbourne", cta: "See Melbourne Shows" },
+    { id: "scw-surge-point", featured: true, region: "metro", category: "scw", name: "SCW: Surge Point", place: "Melbourne, VIC", lat: -37.8136, lng: 144.9631, when: "March 2027 · Date TBC", detail: "Melbourne venue and prices TBC.", href: "#tour-2027", cta: "See 2027 Tour" },
+    { id: "scw-west-end", featured: true, region: "metro", category: "scw", name: "SCW: West-End Warfare", place: "Werribee & Geelong, VIC", lat: -37.9000, lng: 144.6600, when: "April 2027 · Dates TBC", detail: "Werribee and Geelong venues TBC.", href: "#tour-2027", cta: "See 2027 Tour" },
+    { id: "scw-classic", featured: true, region: "metro", category: "scw", name: "SCW: Southern Cross Classic", place: "Melbourne, VIC", lat: -37.8136, lng: 144.9631, when: "ANZAC Day Eve · April 2027", detail: "Melbourne venue and prices TBC.", href: "#tour-2027", cta: "See 2027 Tour" },
+    { id: "scw-autumn-slam", featured: true, region: "sa", category: "scw", name: "SCW: Autumn Slam", place: "Adelaide, SA", lat: -34.9285, lng: 138.6007, when: "May 2027 · 2 nights · Dates TBC", detail: "Night 1 All-Ages, Night 2 18+ After Dark. Venue TBC.", href: "#tour-2027", cta: "See 2027 Tour" },
+    { id: "scw-coronation", featured: true, region: "metro", category: "scw", name: "SCW: Coronation", place: "Melbourne, VIC", lat: -37.8136, lng: 144.9631, when: "King's Birthday · Monday 14 June 2027", detail: "Melbourne venue and prices TBC.", href: "#tour-2027", cta: "See 2027 Tour" },
+    { id: "scw-sunraysia", featured: true, region: "regional", category: "scw", name: "SCW: Sunraysia Summer", place: "Mildura, VIC", lat: -34.1850, lng: 142.1625, when: "July 2027 · Date TBC", detail: "Regional Victoria venue TBC.", href: "#tour-2027", cta: "See 2027 Tour" },
+    { id: "scw-winter-warfare", featured: true, region: "regional", category: "scw", name: "SCW: Winter Warfare", place: "Traralgon & Sale, VIC", lat: -38.1958, lng: 146.5403, when: "August 2027 · Dates TBC", detail: "Gippsland venues TBC.", href: "#tour-2027", cta: "See 2027 Tour" },
+    { id: "scw-premiership", featured: true, region: "metro", category: "scw", name: "SCW: Premiership Pursuit", place: "Melbourne, VIC", lat: -37.8136, lng: 144.9631, when: "AFL Grand Final Eve · Friday 1 October 2027", detail: "Melbourne venue and prices TBC.", href: "#tour-2027", cta: "See 2027 Tour" },
+    { id: "scw-fright-night", featured: true, region: "metro", category: "scw", name: "SCW: Fright Night", place: "Melbourne, VIC", lat: -37.8136, lng: 144.9631, when: "Halloween · October 2027", detail: "Melbourne venue and prices TBC.", href: "#tour-2027", cta: "See 2027 Tour" },
+    { id: "scw-high-stakes", featured: true, region: "metro", category: "scw", name: "SCW: High Stakes", place: "Melbourne, VIC", lat: -37.8136, lng: 144.9631, when: "Melbourne Cup Eve · Monday 1 November 2027", detail: "Melbourne venue and prices TBC.", href: "#tour-2027", cta: "See 2027 Tour" },
     { id: "mcw", featured: false, region: "metro", category: "indie", name: "Melbourne City Wrestling (MCW)", place: "Melbourne, VIC", lat: -37.8136, lng: 144.9631, when: "Check official schedule", detail: "Show dates and ticket prices are not listed here.", href: "https://melbournecitywrestling.com.au", cta: "Check official schedule", external: true },
     { id: "row", featured: false, region: "metro", category: "indie", name: "Renegades of Wrestling (ROW)", place: "Melbourne, VIC", lat: -37.8136, lng: 144.9631, when: "Check official schedule", detail: "Show dates and ticket prices are not listed here.", href: "https://www.instagram.com/rowrestlingau/", cta: "Check official schedule", external: true },
     { id: "mxw", featured: false, region: "regional", category: "indie", name: "MXW Pro Wrestling", place: "Ballarat, VIC", lat: -37.5622, lng: 143.8503, when: "Check official schedule", detail: "Show dates and ticket prices are not listed here.", href: "https://www.instagram.com/mxw_pw/", cta: "Check official schedule", external: true },
@@ -90,7 +102,7 @@
       body: [
         "Midnight Frontier, NextWave Interactive, TrueGrid Solar & Storage, and Relic Wear are official sponsors of Southern Cross Wrestling.",
         "Visit the Sponsors tab to open each official sponsor page.",
-        "Local Ballarat and Bendigo businesses can also enquire about Goldfields micro-sponsor tiers at $150, $250, and $500."
+        "Businesses can enquire about 2027 packages from $50 Digital and Socials through Match Partner, plus $0 contra and community partner slots."
       ]
     },
     {
@@ -116,12 +128,13 @@
       dateLabel: "Dates TBC",
       publishedAt: "2026-12-14T00:00:00+11:00",
       source: "SCW Official",
-      title: "Upcoming Melbourne Shows In Planning (TBC)",
+      title: "SCW 2027 Tour Adds Melbourne, Regional Victoria And Adelaide",
       image: "assets/banners/scw-night2-bendigo-bash-1080x1350.png",
-      excerpt: "Melbourne dates and venues are TBC, alongside the regional Goldfields tour.",
+      excerpt: "After The Goldfields Clash, the 2027 tour continues through Melbourne, Werribee, Geelong, Adelaide, Mildura, Traralgon, and Sale.",
       body: [
-        "More SCW shows are planned for Melbourne alongside the regional Goldfields tour.",
-        "Dates, venues, ticket prices, and the card are TBC. Join the waitlist to hear as soon as they are announced."
+        "The Goldfields Clash remains the launch weekend: Ballarat Brawl on Friday 5 March 2027 and Bendigo Bash on Saturday 6 March 2027.",
+        "The 2027 tour then lists Surge Point, West-End Warfare, Southern Cross Classic, Autumn Slam, Coronation, Sunraysia Summer, Winter Warfare, Premiership Pursuit, Fright Night, and High Stakes.",
+        "Venues, ticket prices, and cards stay TBC until they are confirmed. The full schedule is on the Events tab."
       ]
     },
     {
@@ -131,12 +144,12 @@
       dateLabel: "Open now",
       publishedAt: "2026-12-12T00:00:00+11:00",
       source: "SCW Official",
-      title: "Talent, Ring Crew & Local Micro-Sponsors ($150/$250/$500) Open",
+      title: "Talent, Ring Crew & 2027 Sponsor Packages Open",
       image: "assets/banners/scw-night1-ballarat-brawl-1080x1350.png",
-      excerpt: "Wrestlers, ring crew, and Ballarat and Bendigo businesses can register interest. Local micro-sponsor tiers are $150, $250, and $500.",
+      excerpt: "Wrestlers, ring crew, and local businesses can register interest. 2027 sponsor packages start at $50 Digital and Socials, with contra and community partner options.",
       body: [
-        "Australian pro wrestlers, referees, ring announcers, commentators, and ring crew can send a booking request for The Goldfields Clash and upcoming Melbourne shows.",
-        "Ballarat and Bendigo businesses can enquire about local Goldfields micro-sponsor tiers: $150 Ring Partner, $250 Match Sponsor, and $500 Event Partner.",
+        "Australian pro wrestlers, referees, ring announcers, commentators, and ring crew can send a booking request for The Goldfields Clash and the 2027 SCW tour.",
+        "Businesses can enquire about Digital and Socials Supporter ($50–$100 AUD), Website + Show-Night Micro Partner ($150–$250 AUD), Match / Pre-Show Partner ($350–$500 AUD), or $0 Contra / Trade-Out and Community Partner.",
         "Talent bookings for the card stay TBC until they are announced."
       ]
     },
@@ -805,6 +818,61 @@
       "\nReel: " + val(tf, "reel") + "\nShows: " + (shows.join(", ") || "Not specified") + "\nNotes: " + val(tf, "notes") + "\n");
   });
 
+  function copyText(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function (resolve, reject) {
+      var area = document.createElement("textarea");
+      area.value = text;
+      area.setAttribute("readonly", "");
+      area.style.position = "fixed";
+      area.style.left = "-9999px";
+      document.body.appendChild(area);
+      area.select();
+      try {
+        if (document.execCommand("copy")) resolve();
+        else reject(new Error("copy failed"));
+      } catch (err) {
+        reject(err);
+      }
+      document.body.removeChild(area);
+    });
+  }
+
+  function bindCopyButton(id, getText, okMessage) {
+    var btn = document.getElementById(id);
+    if (!btn) return;
+    btn.addEventListener("click", function () {
+      var st = document.getElementById("sponsor-status");
+      copyText(getText()).then(function () {
+        if (st) st.textContent = okMessage;
+      }).catch(function () {
+        if (st) st.textContent = "Copy failed. Select the text and copy it manually.";
+      });
+    });
+  }
+
+  function sponsorSummary(form) {
+    return [
+      "Name: " + val(form, "name"),
+      "Business / Promotion: " + (val(form, "business") || "Not specified"),
+      "Email: " + val(form, "email"),
+      "Phone: " + (val(form, "phone") || "Not specified"),
+      "Inquiry type: " + val(form, "type"),
+      "Package: " + (val(form, "package") || "Not specified"),
+      "Preferred show / tour stop: " + (val(form, "show") || "Not specified"),
+      "Message: " + val(form, "message")
+    ].join("\n");
+  }
+
+  bindCopyButton("copy-sponsor-email", function () { return EMAIL; }, "Copied " + EMAIL + ".");
+  bindCopyButton("copy-sponsor-email-fallback", function () { return EMAIL; }, "Copied " + EMAIL + ".");
+  bindCopyButton("copy-sponsor-summary", function () {
+    var summary = document.getElementById("sponsor-summary");
+    return summary ? summary.value : "";
+  }, "Copied the inquiry summary.");
+
   var sf = document.getElementById("sponsor-form");
   if (sf) sf.addEventListener("submit", function (e) {
     e.preventDefault();
@@ -815,10 +883,13 @@
     if (!emailOk(email)) { st.textContent = "Please enter a valid email address."; sf.elements.email.focus(); return; }
     if (!type) { st.textContent = "Please choose an inquiry type."; sf.elements.type.focus(); return; }
     if (!message) { st.textContent = "Please enter a message."; sf.elements.message.focus(); return; }
-    st.textContent = "Opening your email app… If nothing opens, email " + EMAIL + ".";
-    mailto("SCW Sponsor & Booking Inquiry – " + type + " – " + name,
-      "Name: " + name + "\nBusiness / Promotion: " + val(sf, "business") + "\nEmail: " + email +
-      "\nInquiry type: " + type + "\nMessage: " + message + "\n");
+    var summary = sponsorSummary(sf);
+    var fallback = document.getElementById("sponsor-fallback");
+    var summaryBox = document.getElementById("sponsor-summary");
+    if (summaryBox) summaryBox.value = summary;
+    if (fallback) fallback.hidden = false;
+    st.textContent = "Opening your email app… If nothing opens, copy the email address and inquiry summary below.";
+    mailto("SCW Sponsor & Booking Inquiry – " + type + " – " + name, summary + "\n");
   });
 
   /* ---------- Boot ---------- */

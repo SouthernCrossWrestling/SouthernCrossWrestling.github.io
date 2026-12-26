@@ -7,11 +7,11 @@ A free, static website for **GitHub Pages**. Plain HTML, CSS, and vanilla JavaSc
 | Tab | Link | Contents |
 |---|---|---|
 | Home | `#home` | Victoria & WWE wrestling news hub with 16:9 photo cards, a Featured Lead Story, category filters, live headlines with SCW and Victorian Indie posts, sticky SCW sidebar with countdown and Shows Near Me widget |
-| Events | `#events` | The Goldfields Clash (Ballarat Brawl Friday 5 March 2027, Bendigo Bash Saturday 6 March 2027), countdown, roadmap, match card TBC, Melbourne shows TBC, early-bird waitlist |
+| Events | `#events` | The Goldfields Clash (Ballarat Brawl Friday 5 March 2027, Bendigo Bash Saturday 6 March 2027), countdown, full 2027 tour schedule, match card TBC, early-bird waitlist |
 | Shows Near Me | `#shows` | Town/postcode or browser location, Haversine distances in km, Featured SCW First / Closest First, SCW shows plus Victorian indie promotions |
 | Roster & Titles | `#roster` | SCW Heavyweight Men's Championship, SCW Women's Championship, and SCW Tag Team Championships (Vacant / TBC), wrestler spotlights TBC, talent and booking form |
 | Merch | `#merch` | Official SCW merch coming soon and Notify Me. Separate from Relic Wear |
-| Sponsors | `#sponsors` | Four official sponsor cards with category labels, each linking to that sponsor's standalone GitHub Pages site, plus $150 / $250 / $500 micro-sponsor tiers, sponsor pack PDF, inquiry form |
+| Sponsors | `#sponsors` | Four official sponsor cards with category labels, each linking to that sponsor's standalone GitHub Pages site, Why Sponsor SCW trust bar, four 2027 packages ($50–$100, $150–$250, $350–$500, $0 contra/community), 2027 sponsor pack PDF, inquiry form with copy-email fallback |
 | Fan Zone | `#fanzone` | localStorage fan polls, matchday FAQ, press and media kit |
 
 Without JavaScript, all sections are shown one after another.
@@ -31,7 +31,7 @@ assets/sponsors/*.svg      Four official sponsor logos
 assets/motifs/*.svg        Gold-rush motif kit and news fallback graphic
 assets/banners/*.png       Goldfields Clash banners and posters
 assets/titles/*.svg        Championship crests
-assets/docs/*.pdf          Sponsor pack
+assets/docs/*.pdf          2027 sponsor pack
 sponsors/sponsor.css       Shared sponsor placeholder styling
 sponsors/<slug>/index.html Dedicated sponsor pages
 favicon.ico                Site icon
@@ -40,7 +40,7 @@ favicon.ico                Site icon
 
 ## Forms
 
-Waitlist, merch notify, talent, and sponsor forms open the visitor's email app with a pre-filled message to **scwrestlingvic@gmail.com**. No payment is taken.
+Waitlist, merch notify, talent, and sponsor forms open the visitor's email app with a pre-filled message to **scwrestlingvic@gmail.com**. The sponsor form also offers a copy-email button and a copy-ready inquiry summary if no mail app opens. No payment is taken.
 
 ## Preview locally
 
