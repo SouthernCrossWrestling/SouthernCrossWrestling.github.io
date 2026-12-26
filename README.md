@@ -11,7 +11,7 @@ A free, static website for **GitHub Pages**. Plain HTML, CSS, and vanilla JavaSc
 | Shows Near Me | `#shows` | Town/postcode or browser location, Haversine distances in km, Featured SCW First / Closest First, SCW shows plus Victorian indie promotions |
 | Roster & Titles | `#roster` | SCW Heavyweight Men's Championship, SCW Women's Championship, and SCW Tag Team Championships (Vacant / TBC), wrestler spotlights TBC, talent and booking form |
 | Merch | `#merch` | Official SCW merch coming soon and Notify Me. Separate from Relic Wear |
-| Sponsors | `#sponsors` | Four official sponsor cards with category labels, linking to dedicated sponsor pages, plus $150 / $250 / $500 micro-sponsor tiers, sponsor pack PDF, inquiry form |
+| Sponsors | `#sponsors` | Four official sponsor cards with category labels, each linking to that sponsor's standalone GitHub Pages site, plus $150 / $250 / $500 micro-sponsor tiers, sponsor pack PDF, inquiry form |
 | Fan Zone | `#fanzone` | localStorage fan polls, matchday FAQ, press and media kit |
 
 Without JavaScript, all sections are shown one after another.
