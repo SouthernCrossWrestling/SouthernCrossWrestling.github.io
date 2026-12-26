@@ -6,12 +6,12 @@ A free, static website for **GitHub Pages**. Plain HTML, CSS, and vanilla JavaSc
 
 | Tab | Link | Contents |
 |---|---|---|
-| Home | `#home` | Victoria & WWE wrestling news hub, category filters, live headlines with SCW and Victorian Indie posts, sticky SCW sidebar with countdown and Shows Near Me widget |
+| Home | `#home` | Victoria & WWE wrestling news hub with 16:9 photo cards, a Featured Lead Story, category filters, live headlines with SCW and Victorian Indie posts, sticky SCW sidebar with countdown and Shows Near Me widget |
 | Events | `#events` | The Goldfields Clash (Ballarat Brawl Friday 5 March 2027, Bendigo Bash Saturday 6 March 2027), countdown, roadmap, match card TBC, Melbourne shows TBC, early-bird waitlist |
 | Shows Near Me | `#shows` | Town/postcode or browser location, Haversine distances in km, Featured SCW First / Closest First, SCW shows plus Victorian indie promotions |
-| Roster & Titles | `#roster` | Three inaugural SCW championships (Vacant / TBC), wrestler spotlights TBC, talent and booking form |
+| Roster & Titles | `#roster` | SCW Heavyweight Men's Championship, SCW Women's Championship, and SCW Tag Team Championships (Vacant / TBC), wrestler spotlights TBC, talent and booking form |
 | Merch | `#merch` | Official SCW merch coming soon and Notify Me. Separate from Relic Wear |
-| Sponsors | `#sponsors` | Four standalone official sponsors, $150 / $250 / $500 micro-sponsor tiers, sponsor pack PDF, inquiry form |
+| Sponsors | `#sponsors` | Four official sponsor cards with category labels, linking to dedicated sponsor pages, plus $150 / $250 / $500 micro-sponsor tiers, sponsor pack PDF, inquiry form |
 | Fan Zone | `#fanzone` | localStorage fan polls, matchday FAQ, press and media kit |
 
 Without JavaScript, all sections are shown one after another.
@@ -27,11 +27,14 @@ index.html                 Page markup
 styles.css                 Gold-rush styling
 hub.js                     Tabs, news, countdown, Shows Near Me, polls, forms
 assets/scw-logo.png        SCW logo
-assets/sponsors/*.svg      Four standalone official sponsor logos
-assets/motifs/*.svg        Gold-rush motif kit
+assets/sponsors/*.svg      Four official sponsor logos
+assets/motifs/*.svg        Gold-rush motif kit and news fallback graphic
 assets/banners/*.png       Goldfields Clash banners and posters
 assets/titles/*.svg        Championship crests
 assets/docs/*.pdf          Sponsor pack
+sponsors/sponsor.css       Shared sponsor placeholder styling
+sponsors/<slug>/index.html Dedicated sponsor pages
+favicon.ico                Site icon
 .nojekyll                  Serve files as-is on GitHub Pages
 ```
 

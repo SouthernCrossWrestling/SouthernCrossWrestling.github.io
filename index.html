@@ -10,6 +10,7 @@
   <meta property="og:description" content="Live wrestling headlines, SCW official news, and Victorian show listings. Goldfields Clash: 5–6 March 2027.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="assets/banners/scw-goldfields-clash-cover-1920x640.png">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
   <link rel="icon" href="assets/scw-logo.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
   <script>document.documentElement.className += " js";</script>
@@ -66,7 +67,9 @@
             </div>
             <p class="news-status" id="news-status" role="status">Loading live wrestling headlines…</p>
             <ul class="news-stream" id="news-feed">
-              <li class="news-card">
+              <li class="news-card featured-lead">
+                <div class="news-thumb"><img src="assets/banners/scw-goldfields-clash-cover-1920x640.png" alt="The Goldfields Clash banner" width="1920" height="640"></div>
+                <p class="featured-kicker">Featured Lead Story</p>
                 <p class="news-meta"><span class="news-date">5–6 March 2027</span><span class="news-badge">SCW Official</span></p>
                 <h3>The Goldfields Clash Locks In March 5–6, 2027 (Ballarat &amp; Bendigo)</h3>
                 <p class="news-excerpt">Night 1 Ballarat Brawl on Friday 5 March 2027 and Night 2 Bendigo Bash on Saturday 6 March 2027. Venues and the card are TBC.</p>
@@ -404,15 +407,15 @@
           </div>
           <ul class="title-grid">
             <li class="title-card">
-              <img class="title-crest" src="assets/titles/scw-victorian-heavyweight-championship.svg" alt="SCW Victorian Heavyweight Championship crest" width="148" height="152">
+              <img class="title-crest" src="assets/titles/scw-heavyweight-mens-championship.svg" alt="SCW Heavyweight Men's Championship crest" width="148" height="152">
               <p class="eyebrow">Inaugural title</p>
-              <h3>SCW Victorian Heavyweight Championship</h3>
+              <h3>SCW Heavyweight Men's Championship</h3>
               <p class="title-champion">Vacant · Inaugural Champion: TBC</p>
             </li>
             <li class="title-card">
-              <img class="title-crest" src="assets/titles/scw-goldfields-openweight-championship.svg" alt="SCW Goldfields Openweight Championship crest" width="148" height="152">
+              <img class="title-crest" src="assets/titles/scw-womens-championship.svg" alt="SCW Women's Championship crest" width="148" height="152">
               <p class="eyebrow">Inaugural title</p>
-              <h3>SCW Goldfields Openweight Championship</h3>
+              <h3>SCW Women's Championship</h3>
               <p class="title-champion">Vacant · Inaugural Champion: TBC</p>
             </li>
             <li class="title-card">
@@ -538,13 +541,13 @@
           <div class="section-head">
             <p class="eyebrow">Official Sponsors</p>
             <h2 id="showcase-title">Sponsor Showcase</h2>
-            <p class="section-lead">Each official sponsor is shown on its own. Logos stay standalone, with no combined lock-ups.</p>
+            <p class="section-lead">Meet the official sponsors of Southern Cross Wrestling. Open a card to visit that sponsor.</p>
           </div>
           <ul class="sponsor-grid">
-            <li class="sponsor-card"><div class="sponsor-logo"><img src="assets/sponsors/midnight-frontier.svg" alt="Midnight Frontier logo" loading="lazy"></div><h3>Midnight Frontier</h3><p class="sponsor-role">Official Sponsor</p></li>
-            <li class="sponsor-card"><div class="sponsor-logo"><img src="assets/sponsors/nextwave-interactive.svg" alt="NextWave Interactive logo" loading="lazy"></div><h3>NextWave Interactive</h3><p class="sponsor-role">Official Sponsor</p></li>
-            <li class="sponsor-card"><div class="sponsor-logo"><img src="assets/sponsors/truegrid-solar-storage.svg" alt="TrueGrid Solar &amp; Storage logo" loading="lazy"></div><h3>TrueGrid Solar &amp; Storage</h3><p class="sponsor-role">Official Sponsor</p></li>
-            <li class="sponsor-card"><div class="sponsor-logo"><img src="assets/sponsors/relic-wear.svg" alt="Relic Wear logo" loading="lazy"></div><h3>Relic Wear</h3><p class="sponsor-role">Official Sponsor</p></li>
+            <li class="sponsor-card"><a class="sponsor-card-link" href="sponsors/midnight-frontier/"><div class="sponsor-logo"><img src="assets/sponsors/midnight-frontier.svg" alt="Midnight Frontier logo" loading="lazy"></div><h3>Midnight Frontier</h3><p class="sponsor-role">Comics &amp; Dark-Fantasy Studio</p></a></li>
+            <li class="sponsor-card"><a class="sponsor-card-link" href="sponsors/nextwave-interactive/"><div class="sponsor-logo"><img src="assets/sponsors/nextwave-interactive.svg" alt="NextWave Interactive logo" loading="lazy"></div><h3>NextWave Interactive</h3><p class="sponsor-role">Gaming Studio</p></a></li>
+            <li class="sponsor-card"><a class="sponsor-card-link" href="sponsors/truegrid-solar-storage/"><div class="sponsor-logo"><img src="assets/sponsors/truegrid-solar-storage.svg" alt="TrueGrid Solar &amp; Storage logo" loading="lazy"></div><h3>TrueGrid Solar &amp; Storage</h3><p class="sponsor-role">Solar &amp; Electrical Trades Company</p></a></li>
+            <li class="sponsor-card"><a class="sponsor-card-link" href="sponsors/relic-wear/"><div class="sponsor-logo"><img src="assets/sponsors/relic-wear.svg" alt="Relic Wear logo" loading="lazy"></div><h3>Relic Wear</h3><p class="sponsor-role">Clothing &amp; Streetwear Apparel</p></a></li>
           </ul>
 
           <div class="micro" id="micro-sponsors" aria-labelledby="micro-title">
@@ -656,7 +659,6 @@
       <p>The Goldfields Clash · Ballarat Brawl, Friday 5 March 2027 · Bendigo Bash, Saturday 6 March 2027</p>
       <p><a href="mailto:scwrestlingvic@gmail.com">scwrestlingvic@gmail.com</a> · <a href="https://www.instagram.com/southerncrosswrestling/" target="_blank" rel="noopener noreferrer">@southerncrosswrestling</a></p>
       <p class="footer-links"><a href="#home">Home</a> · <a href="#events">Events</a> · <a href="#shows">Shows Near Me</a> · <a href="#roster">Roster &amp; Titles</a> · <a href="#merch">Merch</a> · <a href="#sponsors">Sponsors</a> · <a href="#fanzone">Fan Zone</a></p>
-      <p class="footer-sponsor-note">Official sponsors are shown as standalone badges only (no crossover or co-branded logos).</p>
       <p>&copy; <span id="year">2026</span> Southern Cross Wrestling. All rights reserved.</p>
     </div>
   </footer>

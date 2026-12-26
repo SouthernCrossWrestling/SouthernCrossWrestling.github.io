@@ -15,6 +15,7 @@
   var NIGHT1 = new Date("2027-03-05T19:00:00+11:00");
   var BLOCK = /battle championship wrestling|\bbcw\b/i;
   var UNSAFE = /\bn[- ]?word\b|\bnigg(?:er|a)s?\b/i;
+  var NEWS_FALLBACK = "assets/motifs/news-fallback.svg";
   var NEWS_API = "https://southern-cross-wrestling.apps.grok.bot/api/wrestling-news";
   var RSS_FEEDS = [
     { name: "WrestleTalk", url: "https://api.rss2json.com/v1/api.json?rss_url=https://wrestletalk.com/feed/" },
@@ -68,6 +69,7 @@
       publishedAt: "2026-12-20T00:00:00+11:00",
       source: "SCW Official",
       title: "The Goldfields Clash Locks In March 5–6, 2027 (Ballarat & Bendigo)",
+      image: "assets/banners/scw-goldfields-clash-cover-1920x640.png",
       excerpt: "Night 1 Ballarat Brawl on Friday 5 March 2027 and Night 2 Bendigo Bash on Saturday 6 March 2027. Venues and the card are TBC. The early-bird waitlist is open.",
       body: [
         "Southern Cross Wrestling has locked in the launch weekend for The Goldfields Clash.",
@@ -83,10 +85,11 @@
       publishedAt: "2026-12-18T00:00:00+11:00",
       source: "SCW Official",
       title: "2027 Official Sponsors Announced",
-      excerpt: "Midnight Frontier, NextWave Interactive, TrueGrid Solar & Storage, and Relic Wear are backing SCW. Each sponsor is listed on its own, with no combined branding.",
+      excerpt: "Midnight Frontier, NextWave Interactive, TrueGrid Solar & Storage, and Relic Wear are backing SCW.",
+      image: "assets/banners/scw-goldfields-clash-poster-1080x1350.png",
       body: [
         "Midnight Frontier, NextWave Interactive, TrueGrid Solar & Storage, and Relic Wear are official sponsors of Southern Cross Wrestling.",
-        "Each sponsor is shown on its own. Logos stay standalone, with no combined lock-ups or co-branded marks.",
+        "Visit the Sponsors tab to open each official sponsor page.",
         "Local Ballarat and Bendigo businesses can also enquire about Goldfields micro-sponsor tiers at $150, $250, and $500."
       ]
     },
@@ -98,6 +101,7 @@
       publishedAt: "2026-12-16T00:00:00+11:00",
       source: "SCW Official",
       title: "Why Regional Victoria Is Ready for Independent Pro Wrestling",
+      image: "assets/banners/scw-goldfields-clash-poster-1080x1350.png",
       excerpt: "Ballarat and Bendigo already turn out for live sport and local nights. SCW is bringing family-friendly independent wrestling to the Goldfields on 5–6 March 2027.",
       body: [
         "Ballarat and Bendigo already turn out for live sport, local halls, and nights built around a hometown crowd.",
@@ -113,6 +117,7 @@
       publishedAt: "2026-12-14T00:00:00+11:00",
       source: "SCW Official",
       title: "Upcoming Melbourne Shows In Planning (TBC)",
+      image: "assets/banners/scw-night2-bendigo-bash-1080x1350.png",
       excerpt: "Melbourne dates and venues are TBC, alongside the regional Goldfields tour.",
       body: [
         "More SCW shows are planned for Melbourne alongside the regional Goldfields tour.",
@@ -127,6 +132,7 @@
       publishedAt: "2026-12-12T00:00:00+11:00",
       source: "SCW Official",
       title: "Talent, Ring Crew & Local Micro-Sponsors ($150/$250/$500) Open",
+      image: "assets/banners/scw-night1-ballarat-brawl-1080x1350.png",
       excerpt: "Wrestlers, ring crew, and Ballarat and Bendigo businesses can register interest. Local micro-sponsor tiers are $150, $250, and $500.",
       body: [
         "Australian pro wrestlers, referees, ring announcers, commentators, and ring crew can send a booking request for The Goldfields Clash and upcoming Melbourne shows.",
@@ -142,9 +148,10 @@
       publishedAt: "2026-12-10T00:00:00+11:00",
       source: "SCW Official",
       title: "Inaugural SCW Championships Named",
+      image: "assets/banners/scw-night2-bendigo-bash-1080x1350.png",
       excerpt: "SCW has named three inaugural title divisions. Each inaugural champion is TBC.",
       body: [
-        "Southern Cross Wrestling has named three inaugural championships: the SCW Victorian Heavyweight Championship, the SCW Goldfields Openweight Championship, and the SCW Tag Team Championships.",
+        "Southern Cross Wrestling has named three inaugural championships: the SCW Heavyweight Men's Championship, the SCW Women's Championship, and the SCW Tag Team Championships.",
         "Each title is vacant. The inaugural champion is TBC, and no title match is confirmed yet."
       ]
     },
@@ -156,6 +163,7 @@
       publishedAt: "2026-12-08T00:00:00+11:00",
       source: "SCW Official",
       title: "Fan Zone Polls And Matchday FAQ Are Open",
+      image: "assets/banners/scw-goldfields-clash-cover-1920x640.png",
       excerpt: "Fans can vote on the Goldfields crowd and the stipulation they want most. Matchday answers stay honest where details are still TBC.",
       body: [
         "The Fan Zone is open with two Goldfields polls, a matchday FAQ, and the SCW media kit.",
@@ -171,6 +179,7 @@
       publishedAt: "2026-12-19T00:00:00+11:00",
       source: "Victorian Indie",
       title: "Find Victorian Independent Wrestling Near You",
+      image: "assets/banners/scw-goldfields-clash-poster-1080x1350.png",
       excerpt: "SCW lists Victorian independent promotions with official schedule links. Dates and prices stay with each promotion.",
       body: [
         "Victoria has a working independent wrestling scene across Melbourne, Ballarat, Melton, Sunbury, Gippsland, and the south-east.",
@@ -186,6 +195,7 @@
       publishedAt: "2026-12-11T00:00:00+11:00",
       source: "Victorian Indie",
       title: "Ballarat And Goldfields Indie Wrestling Hubs",
+      image: "assets/banners/scw-night1-ballarat-brawl-1080x1350.png",
       excerpt: "MXW Pro Wrestling and Australian Outlaw Wrestling are listed for Ballarat and Creswick. Check each promotion for its own schedule.",
       body: [
         "Ballarat and the nearby Goldfields already host independent wrestling promotions, including MXW Pro Wrestling and Australian Outlaw Wrestling.",
@@ -324,6 +334,15 @@
   }
 
   /* ---------- News ---------- */
+  function firstImageFromHtml(html) {
+    var match = String(html || "").match(/<img[^>]+src=["']([^"']+)["']/i);
+    return match ? match[1] : "";
+  }
+  function rssImage(item) {
+    var enclosure = item.enclosure || {};
+    return item.thumbnail || enclosure.link || enclosure.thumbnail ||
+      firstImageFromHtml(item.content) || firstImageFromHtml(item.description) || "";
+  }
   function normalizeApiItem(item) {
     return {
       id: item.id || item.url,
@@ -334,7 +353,8 @@
       source: item.source || "Wrestling news",
       title: item.title,
       excerpt: item.excerpt || "",
-      url: item.url
+      url: item.url,
+      image: item.image || item.thumbnail || ""
     };
   }
   function normalizeRssItem(item, source) {
@@ -350,8 +370,22 @@
       source: source,
       title: title,
       excerpt: excerpt,
-      url: item.link
+      url: item.link,
+      image: rssImage(item)
     };
+  }
+  function newsThumb(item) {
+    var wrap = document.createElement("div");
+    wrap.className = "news-thumb";
+    var img = document.createElement("img");
+    img.src = item.image || NEWS_FALLBACK;
+    img.alt = item.title ? item.title + " photo" : "Wrestling news photo";
+    img.loading = "lazy";
+    img.addEventListener("error", function () {
+      if (img.getAttribute("src") !== NEWS_FALLBACK) img.src = NEWS_FALLBACK;
+    });
+    wrap.appendChild(img);
+    return wrap;
   }
 
   function fetchJson(url) {
@@ -399,26 +433,30 @@
     });
   }
 
-  function newsCard(item) {
+  function newsCard(item, featured) {
     var li = document.createElement("li");
     if (item.kind === "external") {
-      li.className = "news-card external-news-card";
+      li.className = "news-card external-news-card" + (featured ? " featured-lead" : "");
       li.innerHTML =
+        (featured ? '<p class="featured-kicker">Featured Lead Story</p>' : "") +
         '<p class="news-meta"><span class="news-date"></span><span class="news-badge"></span></p>' +
         "<h3></h3><p class=\"news-excerpt\"></p>" +
         '<a class="btn btn-outline" target="_blank" rel="noopener noreferrer">Read full story</a>';
+      li.insertBefore(newsThumb(item), li.firstChild);
       li.querySelector(".news-date").textContent = item.dateLabel || "";
       li.querySelector(".news-badge").textContent = item.source || "";
       li.querySelector("h3").textContent = item.title || "";
       li.querySelector(".news-excerpt").textContent = item.excerpt || "";
       li.querySelector("a").href = item.url;
     } else {
-      li.className = "news-card";
+      li.className = "news-card" + (featured ? " featured-lead" : "");
       li.innerHTML =
         '<button class="news-card-button" type="button">' +
+        (featured ? '<p class="featured-kicker">Featured Lead Story</p>' : "") +
         '<p class="news-meta"><span class="news-date"></span><span class="news-badge"></span></p>' +
         "<h3></h3><p class=\"news-excerpt\"></p>" +
         '<span class="text-link">Read announcement</span></button>';
+      li.querySelector("button").insertBefore(newsThumb(item), li.querySelector("button").firstChild);
       li.querySelector(".news-date").textContent = item.dateLabel || "";
       li.querySelector(".news-badge").textContent = item.source || "";
       li.querySelector("h3").textContent = item.title || "";
@@ -443,7 +481,7 @@
     }
     var insertedCta = false;
     items.forEach(function (item, i) {
-      list.appendChild(newsCard(item));
+      list.appendChild(newsCard(item, i === 0));
       if (!insertedCta && (i === 3 || i === items.length - 1) && state.newsFilter !== "wwe") {
         var cta = document.createElement("li");
         cta.className = "feed-banner";
